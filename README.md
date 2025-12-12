@@ -33,7 +33,7 @@
 ### 📬 Let's Connect:
 - **GitHub:** [holkar-somesh01](https://github.com/holkar-somesh01)
 - **Instagram:** [@soma_patil.24](https://www.instagram.com/soma_patil.24/)
-- **Email:** someshwarsholkar2004@gmail.com
+- **Email:** someshwarsholkar22@gmail.com
 
 ---
 
