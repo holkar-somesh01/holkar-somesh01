@@ -1,25 +1,46 @@
 # Hi, I'm Someshwar Holkar 👋
 
-### Full Stack Software Engineer | MERN Stack | React Native | TypeScript | Node.js
+### Full Stack Software Engineer | MERN Stack | React Native | TypeScript
 
-I'm a Full Stack Developer specializing in building scalable web, mobile, and desktop applications using modern JavaScript technologies. I enjoy solving real-world problems through clean architecture, efficient backend systems, and intuitive user experiences.
+I am a Full Stack Software Engineer passionate about building scalable, high-performance web, mobile, and desktop applications using modern JavaScript technologies.
 
----
-
-## 🚀 About Me
-
-- 💼 Full Stack Developer with expertise in the MERN Stack ecosystem
-- 📱 Experienced in Web, Mobile (React Native), and Desktop (Electron.js) application development
-- ⚙️ Strong understanding of REST APIs, Authentication, State Management, and Scalable Backend Development
-- 🌱 Currently improving Data Structures & Algorithms (JavaScript) and System Design
-- 🤝 Open to Full-Time Software Engineer opportunities and Freelance projects
-- 💡 Passionate about writing clean, maintainable, and scalable code
+My focus is on writing clean, maintainable code while designing efficient backend architectures and delivering intuitive user experiences. I enjoy solving complex engineering problems, continuously learning new technologies, and following software engineering best practices.
 
 ---
 
-## 💻 Tech Stack
+## 🌐 Portfolio & Contact
 
-### Frontend
+<p align="center">
+
+<a href="https://someshwarholkar.vercel.app" target="_blank">
+<img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20Website-2563EB?style=for-the-badge" />
+</a>
+
+<a href="https://github.com/holkar-somesh01">
+<img src="https://img.shields.io/badge/GitHub-holkar--somesh01-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="mailto:someshwarsholkar22@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail" />
+</a>
+
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+</p>
+
+---
+
+# 💻 Tech Stack
+
+<table>
+<tr>
+
+<td valign="top" width="33%">
+
+### 🎨 Frontend
+
 - React.js
 - Next.js
 - React Native
@@ -30,7 +51,12 @@ I'm a Full Stack Developer specializing in building scalable web, mobile, and de
 - HTML5
 - CSS3
 
-### Backend
+</td>
+
+<td valign="top" width="33%">
+
+### ⚙️ Backend
+
 - Node.js
 - Express.js
 - MongoDB
@@ -38,7 +64,12 @@ I'm a Full Stack Developer specializing in building scalable web, mobile, and de
 - REST APIs
 - JWT Authentication
 
-### Architecture & Tools
+</td>
+
+<td valign="top" width="33%">
+
+### 🛠 Architecture & Tools
+
 - Microservices
 - Redis
 - RabbitMQ
@@ -47,113 +78,61 @@ I'm a Full Stack Developer specializing in building scalable web, mobile, and de
 - Postman
 - VS Code
 
----
+</td>
 
-## 🚀 Featured Projects
-
-### 🏥 Clinic Management System
-- Complete patient management solution
-- Appointment scheduling
-- Billing & Reports
-- Doctor & Staff Management
-
-### 🏛 Politician Visitor Management System
-- Visitor Registration
-- QR Based Entry
-- Appointment Management
-- Admin Dashboard
-
-### 🏠 Rent Management Application
-- Tenant & Property Management
-- Monthly Rent Tracking
-- Expense Management
-- Payment History
+</tr>
+</table>
 
 ---
 
-## 📚 Currently Learning
-
-- Advanced Data Structures & Algorithms
-- System Design
-- Design Patterns
-- Cloud Deployment
-- Docker
-- CI/CD
-
----
-
-## 📈 GitHub Statistics
+# 📈 GitHub Statistics
 
 <p align="center">
 
-<a href="https://git.io/streak-stats">
-<img src="https://streak-stats.demolab.com?user=holkar-somesh01&theme=react&hide_border=true&border_radius=10" />
-</a>
+<img
+height="170"
+src="https://github-readme-stats.vercel.app/api?username=holkar-somesh01&show_icons=true&theme=react&hide_border=true"/>
 
-<br><br>
+<img
+height="170"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=holkar-somesh01&layout=compact&theme=react&hide_border=true"/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=holkar-somesh01&show_icons=true&theme=react&hide_border=true" />
+</p>
 
-<br><br>
+<p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=holkar-somesh01&layout=compact&theme=react&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=holkar-somesh01&theme=react&hide_border=true"/>
 
 </p>
 
 ---
 
-## 🏆 Core Skills
+# 🚀 Engineering Principles
 
-- Full Stack Web Development
-- Mobile Application Development
-- Desktop Application Development
-- REST API Development
-- Authentication & Authorization
-- Database Design
-- State Management
-- Responsive UI Development
-- Clean Code & Scalable Architecture
+- Clean Architecture
+- Scalable System Design
+- RESTful API Development
+- Responsive & Accessible UI
+- Performance Optimization
+- Code Quality & Maintainability
 - Problem Solving
+- Continuous Learning
+- Agile Development
+- Team Collaboration
 
 ---
 
-## 🤝 Connect With Me
+## 📫 Let's Connect
 
-<p align="left">
+- 🌐 Portfolio: **https://someshwarholkar.vercel.app**
+- 💻 GitHub: **https://github.com/holkar-somesh01**
+- 📧 Email: **someshwarsholkar22@gmail.com**
+- 📷 Instagram: **@soma_patil.24**
 
-<a href="https://github.com/holkar-somesh01">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
+---
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
+<p align="center">
 
-<a href="mailto:someshwarsholkar22@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://www.instagram.com/soma_patil.24/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram"/>
-</a>
+*"Building reliable software through clean code, scalable architecture, and continuous learning."*
 
 </p>
-
----
-
-## 💼 Open To
-
-- Software Engineer
-- Full Stack Developer
-- Backend Developer
-- React Developer
-- React Native Developer
-- Node.js Developer
-- Remote Opportunities
-- Freelance Projects
-
----
-
-> *"Build software that solves problems, scales efficiently, and delivers a great user experience."*
-
-⭐ If you find my work interesting, feel free to explore my repositories and connect with me.
