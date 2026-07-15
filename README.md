@@ -1,149 +1,159 @@
 # Hi, I'm Someshwar Holkar 👋
 
-## Full Stack MERN & React Native Developer
+### Full Stack Software Engineer | MERN Stack | React Native | TypeScript | Node.js
 
-I am a Full Stack Developer specializing in building scalable web and mobile applications using the MERN stack and React Native. My experience includes developing RESTful APIs, responsive user interfaces, authentication systems, and cross-platform mobile applications with a strong focus on clean architecture, maintainable code, and performance.
-
----
-
-## About Me
-
-- Full Stack MERN Developer
-- React Native & Expo Developer
-- JavaScript & TypeScript Developer
-- Freelancer
-- Interested in scalable application architecture, backend development, and modern web technologies.
-- Continuously improving my problem-solving skills and software engineering practices.
+I'm a Full Stack Developer specializing in building scalable web, mobile, and desktop applications using modern JavaScript technologies. I enjoy solving real-world problems through clean architecture, efficient backend systems, and intuitive user experiences.
 
 ---
 
-## Technical Skills
+## 🚀 About Me
 
-### Languages
+- 💼 Full Stack Developer with expertise in the MERN Stack ecosystem
+- 📱 Experienced in Web, Mobile (React Native), and Desktop (Electron.js) application development
+- ⚙️ Strong understanding of REST APIs, Authentication, State Management, and Scalable Backend Development
+- 🌱 Currently improving Data Structures & Algorithms (JavaScript) and System Design
+- 🤝 Open to Full-Time Software Engineer opportunities and Freelance projects
+- 💡 Passionate about writing clean, maintainable, and scalable code
 
-- JavaScript (ES6+)
-- TypeScript
+---
+
+## 💻 Tech Stack
 
 ### Frontend
-
 - React.js
+- Next.js
+- React Native
+- TypeScript
+- JavaScript (ES6+)
+- Tailwind CSS
+- Redux Toolkit
 - HTML5
 - CSS3
-- Tailwind CSS
-- Redux
-- Redux Toolkit
-- Context API
-
-### Mobile
-
-- React Native
-- Expo
 
 ### Backend
-
 - Node.js
 - Express.js
+- MongoDB
+- Firebase
 - REST APIs
 - JWT Authentication
 
-### Database
-
-- MongoDB
-- PostgreSQL
-- Firebase
-
-### Tools & Platforms
-
-- Git
-- GitHub
-- Postman
-- Vercel
-- Netlify
-
-### Additional Technologies
-
-- Electron.js
+### Architecture & Tools
+- Microservices
 - Redis
 - RabbitMQ
-- Web Scraping
+- Electron.js
+- Git & GitHub
+- Postman
+- VS Code
 
 ---
 
-# Featured Projects
+## 🚀 Featured Projects
 
-### HRMS (Human Resource Management System)
+### 🏥 Clinic Management System
+- Complete patient management solution
+- Appointment scheduling
+- Billing & Reports
+- Doctor & Staff Management
 
-A full-stack HR management platform built using the MERN stack for managing employees, attendance, payroll, leave management, and role-based access.
+### 🏛 Politician Visitor Management System
+- Visitor Registration
+- QR Based Entry
+- Appointment Management
+- Admin Dashboard
 
-**Key Features**
-
-- Authentication & Authorization
-- Employee Management
-- Payroll Management
-- Leave Management
-- REST API Architecture
-
----
-
-### Vyapar App Clone
-
-A business management application for handling inventory, invoicing, expenses, and customer records.
-
-**Key Features**
-
-- Inventory Management
-- Invoice Generation
-- Expense Tracking
-- Dashboard & Reports
-- Responsive User Interface
+### 🏠 Rent Management Application
+- Tenant & Property Management
+- Monthly Rent Tracking
+- Expense Management
+- Payment History
 
 ---
 
-### Rent Management Application
+## 📚 Currently Learning
 
-A property management application for landlords and tenants.
-
-**Key Features**
-
-- Property Management
-- Tenant Management
-- Rent Tracking
-- Payment Records
-- Dashboard
+- Advanced Data Structures & Algorithms
+- System Design
+- Design Patterns
+- Cloud Deployment
+- Docker
+- CI/CD
 
 ---
 
-## GitHub Statistics
+## 📈 GitHub Statistics
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=holkar-somesh01&show_icons=true&theme=github_dark&hide_border=true"/>
+<a href="https://git.io/streak-stats">
+<img src="https://streak-stats.demolab.com?user=holkar-somesh01&theme=react&hide_border=true&border_radius=10" />
+</a>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=holkar-somesh01&layout=compact&theme=github_dark&hide_border=true"/>
+<br><br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=holkar-somesh01&show_icons=true&theme=react&hide_border=true" />
+
+<br><br>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=holkar-somesh01&layout=compact&theme=react&hide_border=true" />
 
 </p>
 
 ---
 
-## Connect With Me
+## 🏆 Core Skills
 
-- Portfolio: https://someshwarholkar.vercel.app
-- LinkedIn: https://www.linkedin.com/in/someshwar-holkar-819503314
-- GitHub: https://github.com/holkar-somesh01
-- Email: someshwarsholkar22@gmail.com
-
----
-
-## Areas of Interest
-
-- Full Stack Development
-- Backend Engineering
+- Full Stack Web Development
+- Mobile Application Development
+- Desktop Application Development
 - REST API Development
-- React Native Development
-- Software Architecture
-- Performance Optimization
-- Cross-Platform Mobile Applications
+- Authentication & Authorization
+- Database Design
+- State Management
+- Responsive UI Development
+- Clean Code & Scalable Architecture
+- Problem Solving
 
 ---
 
-> "Building reliable software through clean code, scalable architecture, and continuous learning."
+## 🤝 Connect With Me
+
+<p align="left">
+
+<a href="https://github.com/holkar-somesh01">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:someshwarsholkar22@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+<a href="https://www.instagram.com/soma_patil.24/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram"/>
+</a>
+
+</p>
+
+---
+
+## 💼 Open To
+
+- Software Engineer
+- Full Stack Developer
+- Backend Developer
+- React Developer
+- React Native Developer
+- Node.js Developer
+- Remote Opportunities
+- Freelance Projects
+
+---
+
+> *"Build software that solves problems, scales efficiently, and delivers a great user experience."*
+
+⭐ If you find my work interesting, feel free to explore my repositories and connect with me.
