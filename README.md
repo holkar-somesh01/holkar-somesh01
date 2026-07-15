@@ -1,40 +1,149 @@
-### Hi there, I'm Someshwar Holkar! 👋
+# Hi, I'm Someshwar Holkar 👋
 
-🚀 **Full-Stack MERN Developer | React-Native Developer | Electron.js | Javascript | TypeScript | Freelancer**
+## Full Stack MERN & React Native Developer
 
----
-
-### 📌 About Me:
-- 💻 Passionate about **MERN Stack** development and building scalable applications.
-- ⚡ Currently working on **Clinic Management** , **Politician Visitor Management App**, **Rent Management App**.
-- 🎯 Exploring **Firebase** and improving my **DSA skills in JavaScript**.
-- 🔥 Freelancer offering **custom website and mobile app development services**.
+I am a Full Stack Developer specializing in building scalable web and mobile applications using the MERN stack and React Native. My experience includes developing RESTful APIs, responsive user interfaces, authentication systems, and cross-platform mobile applications with a strong focus on clean architecture, maintainable code, and performance.
 
 ---
 
-### 🛠️ Tech Stack:
-- **Frontend:** React.js, Tailwind CSS, Redux, TypeScript, Micro Frontend,Electron.js.
-- **Backend:** Node.js, Express.js, MongoDB, Firebase, Microservices Architecture.
-- **Messaging & Caching:** Redis, RabbitMQ.
-- **Desktop Apps:** Electron.js (MERN).
-- **Other:** Git, GitHub, REST API, Web Scraping.
+## About Me
+
+- Full Stack MERN Developer
+- React Native & Expo Developer
+- JavaScript & TypeScript Developer
+- Freelancer
+- Interested in scalable application architecture, backend development, and modern web technologies.
+- Continuously improving my problem-solving skills and software engineering practices.
 
 ---
 
-### 📈 GitHub Stats & Streak:
-[![GitHub Streak](https://streak-stats.demolab.com?user=holkar-somesh01&theme=react&hide_border=true&border_radius=10&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
+## Technical Skills
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=holkar-somesh01&show_icons=true&theme=react&hide_border=true&border_radius=10)](https://github.com/holkar-somesh01)
+### Languages
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=holkar-somesh01&layout=compact&theme=react&hide_border=true&border_radius=10)](https://github.com/holkar-somesh01)
+- JavaScript (ES6+)
+- TypeScript
+
+### Frontend
+
+- React.js
+- HTML5
+- CSS3
+- Tailwind CSS
+- Redux
+- Redux Toolkit
+- Context API
+
+### Mobile
+
+- React Native
+- Expo
+
+### Backend
+
+- Node.js
+- Express.js
+- REST APIs
+- JWT Authentication
+
+### Database
+
+- MongoDB
+- PostgreSQL
+- Firebase
+
+### Tools & Platforms
+
+- Git
+- GitHub
+- Postman
+- Vercel
+- Netlify
+
+### Additional Technologies
+
+- Electron.js
+- Redis
+- RabbitMQ
+- Web Scraping
 
 ---
 
-### 📬 Let's Connect:
-- **GitHub:** [holkar-somesh01](https://github.com/holkar-somesh01)
-- **Instagram:** [@soma_patil.24](https://www.instagram.com/soma_patil.24/)
-- **Email:** someshwarsholkar22@gmail.com
+# Featured Projects
+
+### HRMS (Human Resource Management System)
+
+A full-stack HR management platform built using the MERN stack for managing employees, attendance, payroll, leave management, and role-based access.
+
+**Key Features**
+
+- Authentication & Authorization
+- Employee Management
+- Payroll Management
+- Leave Management
+- REST API Architecture
 
 ---
 
-⭐ **Feel free to check out my projects and contributions! or website solution!** 🚀
+### Vyapar App Clone
+
+A business management application for handling inventory, invoicing, expenses, and customer records.
+
+**Key Features**
+
+- Inventory Management
+- Invoice Generation
+- Expense Tracking
+- Dashboard & Reports
+- Responsive User Interface
+
+---
+
+### Rent Management Application
+
+A property management application for landlords and tenants.
+
+**Key Features**
+
+- Property Management
+- Tenant Management
+- Rent Tracking
+- Payment Records
+- Dashboard
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=holkar-somesh01&show_icons=true&theme=github_dark&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=holkar-somesh01&layout=compact&theme=github_dark&hide_border=true"/>
+
+</p>
+
+---
+
+## Connect With Me
+
+- Portfolio: https://someshwarholkar.vercel.app
+- LinkedIn: https://www.linkedin.com/in/someshwar-holkar-819503314
+- GitHub: https://github.com/holkar-somesh01
+- Email: someshwarsholkar22@gmail.com
+
+---
+
+## Areas of Interest
+
+- Full Stack Development
+- Backend Engineering
+- REST API Development
+- React Native Development
+- Software Architecture
+- Performance Optimization
+- Cross-Platform Mobile Applications
+
+---
+
+> "Building reliable software through clean code, scalable architecture, and continuous learning."
