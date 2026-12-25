@@ -12,7 +12,7 @@ My focus is on writing clean, maintainable code while designing efficient backen
 
 <p align="center">
 
-<a href="https://someshwarholkar.vercel.app" target="_blank">
+<a href="https://someshwarholkar.in" target="_blank">
 <img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20Website-2563EB?style=for-the-badge" />
 </a>
 
